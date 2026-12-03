@@ -81,7 +81,7 @@ My goal is to become a world-class Software Engineer and AI Engineer while build
 # 📫 Connect With Me
 
 - 📧 Email: marktindi4@gmail.com
-- 💼 LinkedIn: https://linkedin.com/in/goddymac
+- 💼 LinkedIn: https://linkedin.com/in/tindimark
 - 
 
 ---
